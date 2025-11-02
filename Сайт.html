@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoLifestyle</title>
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="icon" href="img/лого.svg">
+</head>
+
+<body>
+    <!-- голова-->
+    <header>
+        <div class="container">
+            <div class="header-flex">
+                <a class="logo" href="./Сайт.html"><img src="./img/logo.png" alt=""></a>
+                <div class="header-links">
+                    <a href="#welcome">Главная</a>
+                    <a href="#news">Новости</a>
+                    <a href="#map-section">Карта мест</a>
+                    <a href="#join-form-section">Присоеденться к нам</a>
+                    <a href="#calendar-section">Календари</a>
+                    <a href="#calculator-section">Калькулятор</a>
+                </div>
+                <div class="login">
+                    <button onclick="document.getElementById('id01').style.display='block'" style="width:auto;" class="LogBut">Войти в аккаунт</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Модальное окно-->
+    <div id="id01" class="modal" style="color: black;">
+  
+        <form class="modal-content animate" action="#" method="post">
+          <div class="imgcontainer">
+            <span onclick="document.getElementById('id01').style.display='none'" class="close" title="Close Modal">&times;</span>
+            <img src="./img/avatar.svg" alt="Avatar" class="avatar">
+          </div>
+      
+          <div class="container" id="LogCon">
+            <label for="signin-email"><b>Почта</b></label>
+            <input id="signin-email" type="text" placeholder="Введите почту" name="email" required>
+            <span class="cd-error-message"></span>
+
+            <br>
+            <br>
+      
+            <label for="signin-password"><b>Пароль</b></label>
+            <input id="signin-password" type="password" placeholder="Введите пароль" name="password" required>
+            <span class="cd-error-message"></span>
+              
+            <input type="submit" class="LogBut" id="LogBut" value="Войти" name="log_in"></input>
+            <label>Еще не зарегистрированы? <a href="#" id="registration-link">Регистрация</a></label>
+            <label>
+              <input type="checkbox" checked="checked" name="remember"> Запомнить меня
+            </label>
+
+            <span class="psw" style="color: black;">Забыл <a href="./Сайт.html">пароль?</a></span>
+          </div>
+        </form>
+    </div>
+
+    <!-- Модальное окно 2 Регистраци-->
+    <div id="id02" class="modal" style="color: black;">
+  
+        <form class="modal-content animate" action="#" method="post">
+          <div class="imgcontainer">
+            <span onclick="document.getElementById('id02').style.display='none'" class="close" title="Close Modal">&times;</span>
+            <img src="./img/avatar-2.svg" alt="Avatar" class="avatar">
+          </div>
+      
+          <div class="container" id="LogCon2">
+            <label for="signin-email2"><b>Почта</b></label>
+            <input id="signin-email2" type="text" placeholder="Введите почту" name="email2" required>
+            <span class="cd-error-message2"></span>
+
+            <br>
+            <br>
+      
+            <label for="signin-password2"><b>Пароль</b></label>
+            <input id="signin-password2" type="password" placeholder="Введите пароль" name="password2" required>
+            <span class="cd-error-message2"></span>
+
+            <br>
+            <br>
+
+            <label for="signin-password22"><b>Повторить пароль</b></label>
+            <input id="signin-password22" type="password" placeholder="Введите пароль" name="password22" required>
+            <span class="cd-error-message2"></span>
+              
+            <input type="submit" class="LogBut2" id="LogBut2" value="Войти" name="log_in"></input>
+          </div>
+        </form>
+    </div>
+
+    <!-- Начало-->
+    <section class="welcome" id="welcome">
+        <div class="welcome-inner">
+            <div class="welcome-box">
+                <h4>Добро пожаловать в EcoLifestyle</h4>
+                <h2>Узнайте, как вести экологически осознанный образ жизни и сократить негативное воздействие на окружающую среду</h2>
+                <div class="info-container">
+                    <div class="info-block active" data-id="1">
+                        <h3>Устойчивое потребление</h3>
+                        <p>Одним из главных аспектов экологически осознанного образа жизни является устойчивое потребление. Это означает использование только тех ресурсов, которые необходимы для удовлетворения наших потребностей, без излишеств и без использования вредных для окружающей среды материалов.</p>
+                    </div>
+                    <div class="info-block" data-id="2">
+                        <h3>Энергосбережение</h3>
+                        <p>Энергосбережение - это еще один важный аспект экологически осознанного образа жизни. Оно включает в себя использование энергии более эффективно, например, путем установки энергоэффективных приборов, снижения потребления энергии в быту и т.д.</p>
+                    </div>
+                    <div class="info-block" data-id="3">
+                        <h3>Сортировка и переработка отходов</h3>
+                        <p>Сортировка и переработка отходов помогают уменьшить количество мусора, который попадает на свалки. Это в свою очередь позволяет сократить негативное воздействие на окружающую среду и сберечь ресурсы планеты.</p>
+                    </div>
+                    <div class="info-block" data-id="4">
+                        <h3>Использование экологически чистых материалов и продуктов</h3>
+                        <p>Использование экологически чистых материалов и продуктов - это еще один способ вести экологически осознанный образ жизни. Например, можно использовать натуральные ткани вместо синтетических, экологически чистые моющиесредства вместо химических, а также выбирать продукты без пестицидов и ГМО. Кроме того, следует отказаться от использования одноразовых пластиковых изделий в пользу переиспользуемых альтернатив, таких как многоразовые контейнеры, стаканы и приборы.</p>
+                    </div>
+                    <div data-id="5"></div>
+                    <a href="#" class="welcome_button">Дальше...</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Перрвое начало-->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-inner">
+                <h1>Зачем вам это нужно?</h1>
+                <div class="about-list">
+                    <div class="about-item">
+                        <img src="img/tree-decidious-svgrepo-com.svg" alt=")">
+                        <span class="about-text">
+                            <h2>Защитите окружающую среду</h2>
+                            <p>Экологичный образ жизни может помочь сократить ваш углеродный след и защитить окружающую среду для будущих поколений.</p>
+                        </span>
+                    </div>
+                    <div class="about-item">
+                        <img src="img/health-care-diet-svgrepo-com.svg" alt=")">
+                        <span class="about-text">
+                            <h2>Улучшите свое здоровье</h2>
+                            <p>Выбирая органические и натуральные продукты, уменьшая воздействие токсинов и проводя больше времени на свежем воздухе, вы можете улучшить свое здоровье и самочувствие.</p>
+                        </span>
+                    </div>
+                    <div class="about-item">
+                        <img src="img/money-svgrepo-com.svg" alt=")">
+                        <span class="about-text">
+                            <h2>Экономьте деньги</h2>
+                            <p>Сокращая количество отходов, используя энергоэффективную бытовую технику и выбирая экологически чистые продукты, вы можете сэкономить деньги на своих ежемесячных расходах.</p>
+                        </span>
+                    </div>
+                </div>
+                <a href="#service"><button id="about-button">Начать</button></a>
+            </div>
+        </div>
+    </section>
+
+    <!--Второе-->
+    <section id="service">
+        <div class="container">
+          <h2>Может быть интересным...</h2>
+          <div class="row">
+            <div class="col">
+                <h3>Переработка ресурсов</h3>
+                <p>Найдите компании и организации, которые принимают и перерабатывают различные виды материалов, от электроники до пластмасс.</p>
+                <a href="https://factories.kz/producers/sortirovka-i-pererabotka-tverdykh-otkhodov">Узнать больше</a>
+              </div>
+            <div class="col">
+              <h3>Покупки с минимальными выбросами</h3>
+              <p>Найдите местные магазины и рынки, где продаются продукты без упаковки, и советы о том, как делать покупки, не создавая отходов.</p>
+              <a href="https://www.tourister.ru/world/asia/kazakhstan/city/astana/publications/1667">Узнать больше</a>
+            </div>
+            <div class="col">
+              <h3>Экологически чистые поделки DIY</h3>
+              <p>Откройте для себя простые и увлекательные проекты DIY, которые сделают ваш дом и офис более экологичными и долговременным.</p>
+              <a href="https://www.ivd.ru/dizajn-i-dekor/dekorirovanie/13-predmetov-ekodekora-kotorye-mozhno-sdelat-svoimi-rukami-35351">Узнать больше</a>
+            </div>
+          </div>
+        </div>
+    </section>
+      
+    <!-- Новости -->
+    <section id="news">
+        <h2>Последние новости</h2>
+        <div class="news-container">
+          <div class="news-item">
+            <img src="./img/visat.jpg" alt="Новость 1">
+            <h3>Более 10 тысяч деревьев высадят весной в Алматы</h3>
+            <p>АЛМАТЫ. КАЗИНФОРМ - В Алматы начались ежегодные посадки деревьев лиственных и хвойных пород. Весной планируется высадить свыше 10 тысяч саженцев, в том числе и в рамках акции «Зеленый двор» с участием жителей города, передает корреспондент МИА «Казинформ».</p>
+            <a href="https://www.inform.kz/ru/bolee-10-tysyach-derev-ev-vysadyat-vesnoy-v-almaty_a4051819">Читать далее</a>
+          </div>
+          <div class="news-item">
+            <img src="./img/potepl.jpg" alt="Новость 2">
+            <h3>Изменение климата делает Землю «непригодной для жизни», предупреждает глава ООН</h3>
+            <p>НЬЮ-ЙОРК. КАЗИНФОРМ - 23 марта – Всемирный метеорологический день. В послании по этому поводу Генеральный секретарь ООН Анитониу Гутериш предупредил, что в результате изменения климата экстремальные метеорологические, климатические и гидрологические явления становятся все более частыми и интенсивными во многих частях мира и все это может обернуться тем, что наша планета станет «непригодной для жизни». Об этом передает МИА «Казинформ» со ссылкой на Новости ООН.</p>
+            <a href="https://www.inform.kz/ru/izmenenie-klimata-delaet-zemlyu-neprigodnoy-dlya-zhizni-preduprezhdaet-glava-oon_a4049066">Читать далее</a>
+          </div>
+          <div class="news-item">
+            <img src="./img/ozel.jpg" alt="Новость 3">
+            <h3>Костанай будут озеленять по-новому</h3>
+            <p>КОСТАНАЙ. КАЗИНФОРМ —В Костанае проведено комплексное обследование современного состояния зеленых насаждений и вынесены рекомендации по озеленению города, передает корреспондент МИА «Казинформ».</p>
+            <a href="https://www.inform.kz/ru/kostanay-budut-ozelenyat-po-novomu_a4050350">Читать далее</a>
+          </div>
+        </div>
+    </section>
+
+    <!-- Карта -->
+    <section class="map-section" id="map-section">
+        <div class="map-wrapper">
+          <h2 class="map-title">Карта магазинов и мест переработки</h2>
+          <div class="map-container">
+            <div class="map" id="map"><iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3A123373a43e79433d9d4eaa256f306d930e72dae95185e60862c79d02a99888ff&amp;source=constructor" width="100%" height="500" frameborder="0"></iframe></div>
+            <div class="map-info">
+              <h3 class="map-subtitle">Что на карте?</h3>
+              <ul class="map-list">
+                <li class="map-item">
+                  <span class="map-icon green"></span>
+                  <span class="map-text">Эко-магазины</span>
+                </li>
+                <li class="map-item">
+                  <span class="map-icon blue"></span>
+                  <span class="map-text">Места переработки</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="add-place-section">
+          <h2 class="add-place-title">Добавить новое место на карту</h2>
+          <form class="add-place-form">
+            <div class="form-group">
+              <label for="place-name">Название места:</label>
+              <input type="text" class="place_in" id="place-name" required>
+            </div>
+            <div class="form-group">
+              <label for="place-address">Адрес:</label>
+              <input type="text" class="place_in" id="place-address" required>
+            </div>
+            <div class="form-group">
+              <label class="opis" for="place-description">Описание:</label>
+              <textarea id="place-description" class="place_in" required></textarea>
+            </div>
+            <button type="button" class="submit-btn">Отправить</button>
+          </form>
+        </div>
+    </section>
+
+    <!-- Форма участинка -->
+    <section class="join-form-section" id="join-form-section">
+        <h2 class="join-form-title">Присоединяйтесь к нашему движению!</h2>
+        <p>Присоединяйтесь к нашему движению и станьте частью экологической сознательности! Зарегистрируйтесь в форме ниже, чтобы принять участие в наших экологических инициативах, таких как уборка территории и группы активистов. Мы будем рады видеть вас в нашей команде!</p>
+        <form class="join-form">
+          <div class="form-group">
+            <label for="join-name">Ваше имя:</label>
+            <input type="text" id="join-name" name="join-name" required>
+          </div>
+          <div class="form-group">
+            <label for="join-email">Email:</label>
+            <input type="email" id="join-email" name="join-email" required>
+          </div>
+          <div class="form-group">
+            <label for="join-phone">Номер телефона:</label>
+            <input type="tel" id="join-phone" name="join-phone" required>
+          </div>
+          <div class="form-group">
+            <label for="join-message">Сообщение:</label>
+            <textarea id="join-message" name="join-message" required></textarea>
+          </div>
+          <button type="submit" class="join-btn">Присоединиться</button>
+        </form>
+    </section>
+
+    <!-- Календари -->
+    <section class="calendar-section" id="calendar-section">
+        <h2 class="calendar-title">Календари</h2>
+        <p>Эти календари помогут вам не пропустить события или мероприятия, а также уведомит о грядущих скидках на продукты</p>
+        <div class="calendar-wrapper">
+          <div class="events-calendar">
+            <h3>Календарь мероприятий и событий</h3>
+            <div class="calendar"></div>
+          </div>
+          <div class="shopping-calendar">
+            <h3>Календарь устойчивых покупок</h3>
+            <div class="calendar"></div>
+          </div>
+        </div>
+    </section>
+      
+    <!-- Калькулятор -->
+    <section class="calculator-section" id="calculator-section">
+        <h2 class="calculator-title">Калькулятор потребления ресурсов</h2>
+        <form class="calculator-form">
+          <div class="form-group">
+            <label for="water-consumption">Потребление воды (литры):</label>
+            <input type="number" id="water-consumption" name="water-consumption" min="0" required>
+          </div>
+          <div class="form-group">
+            <label for="electricity-consumption">Потребление электроэнергии (кВт*час):</label>
+            <input type="number" id="electricity-consumption" name="electricity-consumption" min="0" required>
+          </div>
+          <div class="form-group">
+            <label for="gas-consumption">Потребление газа (м³):</label>
+            <input type="number" id="gas-consumption" name="gas-consumption" min="0" required>
+          </div>
+          <button type="submit" class="calculate-btn">Рассчитать</button>
+        </form>
+        <div class="calculator-result">
+          <h3 class="result-title">Ваш результат:</h3>
+          <p class="result-text">Здесь будет результат расчета</p>
+          <p class="emissions-text"></p>
+          <p class="impact-text"></p>
+        </div>
+    </section>
+
+    <!-- Видео -->
+    <section class="video">
+        <div class="container">
+            <div class="video-inner">
+                <h1>Видео о нашей работе</h1>
+                <p>А вот и видео, как мы работаем</p>
+                <div class="video-box">
+                    <div class="video-button">
+                        <div class="video-modal">
+                            <button class="video-modal-btn">Смотреть видео</button>
+                            <div class="video-modal-overlay">
+                              <div class="video-modal-content">
+                                <button class="video-modal-close">&times;</button>
+                                <iframe width="560" height="315" src="https://www.youtube.com/embed/aB7gQTXBVWE" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+                              </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer>
+        <div class="footer-wrapper">
+            <div class="social-links">
+                <h3>Мы в социальных сетях:</h3>
+                <div class="social-links-flex">
+                  <div><a href="https://www.facebook.com/pages/Экономический%20лицей%20астана/693050014087577/"><i class="fab fa-facebook"></i> </a></div>
+                  <div><a href="https://le-astana.kz/"><i class="fab fa-linkedin"></i></a></div>
+                  <div><a href="https://www.instagram.com/too_economic_lyceum/"><i class="fab fa-instagram"> </i></a></div>
+                  <div><a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"><i class="fab fa-youtube"></i></a></div>
+                </div>
+                <h3>Контактная информация:</h3>
+                <ul>
+                <li><i class="fas fa-map-marker-alt"></i> Адрес: г. Астана, улица Туркестан, 8/3, 3 этаж</li>
+                <li><i class="fas fa-phone"></i> Телефон: +7 (702) 198-03-68</li>
+                <li><i class="fas fa-envelope"></i> Email: ismadanik27@gmail.com</li>
+                </ul>
+                <div class="footer-logo">
+                    <a href="./Сайт.html"><img src="./img/logo.png" alt="logo"></a>
+                </div>
+            </div>
+            
+            <div class="contact-info">
+                <h3>Вот где мы находимся!</h3>
+                <p>Наш глав офис в городе Астана, улица Туркестан, 8/3, С1, <br> 3 этаж, класс 3.4</p>
+                <div class="footer-map">
+                    <iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3Aaf8407105f64a59a28c5495d901042c111dc6834ca2cd2a335bed618c08a7618&amp;source=constructor" width="100%" height="400" frameborder="0"></iframe>
+                </div>
+            </div>
+            
+            <div class="feedback-form">
+                <h3>Обратная связь:</h3>
+                <form action="#" method="post">
+                <label for="name">Имя:</label>
+                <input type="text" id="footer-name" name="name" required>
+            
+                <label for="email">Email:</label>
+                <input type="email" id="footer-email" name="email" required>
+            
+                <label for="message">Сообщение:</label>
+                <textarea id="message" name="footer-message" required></textarea>
+            
+                <button type="submit">Отправить</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-l">
+            (с) 2023. Все права защищены.
+        </div>
+    </footer>
+</body>
+<script src="js/jquery-3.5.1.min.js"></script>
+<script src="https://kit.fontawesome.com/db158aa3c5.js" crossorigin="anonymous"></script>
+
+<!-- Скрипт для плавного перехода -->
+<script>
+    $(document).ready(function(){
+    $('a[href^="#"]').on('click', function(event) {
+        event.preventDefault();
+
+        var target = this.hash;
+        var $target = $(target);
+
+        $('html, body').animate({
+            'scrollTop': $target.offset().top
+        }, 1000, 'swing');
+    });
+});
+</script>
+
+<!--Скрипт для модального окна 1-->
+<script>
+    var modal = document.getElementById('id01');
+    
+    window.onclick = function(event) {
+        if (event.target == modal) {
+            modal.style.display = "none";
+        }
+        if (event.target == modal2) {
+            modal2.style.display = "none";
+        }
+    }
+
+    var registrationLink = document.getElementById('registration-link');
+
+    registrationLink.addEventListener('click', function(event) {
+        event.preventDefault(); 
+        modal.style.display = "none";
+        modal2.style.display = "block";
+    });
+
+  // Валидация почты
+    function validateEmail(email) {
+    if (email.length === 0) {
+        return {
+        error: 'Это поле обязательно для заполнения'
+        };
+    }
+    var pattern = /^[a-z0-9_.-]+@[a-z0-9-]+\.([a-z]{1,6}\.)?[a-z]{2,6}$/i;
+    if (email.search(pattern) === -1) {
+        return {
+        error: 'Поле email не соответствует формату'
+        };
+    }
+    return {
+        valid: true
+    };
+    }
+
+
+    // Валидация пароля
+    function validatePassword(password) {
+    if (password.length === 0) {
+        return {
+        error: 'Это поле обязательно для заполнения'
+        };
+    }
+    if (password.length < 6) {
+        return {
+        error: 'Пожалуйста, введите 6 или более символов.'
+        };
+    }
+    return {
+        valid: true
+    };
+    }
+
+    function validateInput($input, validate) {
+    var result = validate($input.val());
+    if (result.error) {
+        $input.addClass('has-error')
+        .next('span')
+        .addClass('is-visible')
+        .text(result.error);
+    } else {
+        $input.removeClass("has-error")
+        .next('span')
+        .removeClass('is-visible')
+        .text('');
+    }
+    return result.valid;
+    }
+
+    var $signinEmail = $('#signin-email').on('change keyup', function() {
+    validateInput($signinEmail, validateEmail);
+    });
+
+    var $signinPassword = $('#signin-password').on('change keyup', function() {
+    validateInput($signinPassword, validatePassword);
+    });
+
+    $('#id01 form').on('submit', function(e) {
+    var valid = validateInput($signinEmail, validateEmail) &
+        validateInput($signinPassword, validatePassword);
+    if (!valid) {
+        e.preventDefault(); 
+    }
+    });
+    
+    $(".modal").scroll(function() { return false; });
+</script>
+
+<!--Скрипт для модального окна 2 Регистрация-->
+<script>
+    var modal = document.getElementById('id01');
+    var modal2 = document.getElementById('id02');
+
+    var registrationLink = document.getElementById('registration-link');
+
+    registrationLink.addEventListener('click', function(event) {
+        event.preventDefault(); 
+        modal.style.display = "none";
+        modal2.style.display = "block";
+    });
+
+  // Валидация почты
+    function validateEmail2(email) {
+    if (email.length === 0) {
+        return {
+        error: 'Это поле обязательно для заполнения'
+        };
+    }
+    var pattern2 = /^[a-z0-9_.-]+@[a-z0-9-]+\.([a-z]{1,6}\.)?[a-z]{2,6}$/i;
+    if (email.search(pattern2) === -1) {
+        return {
+        error: 'Поле email не соответствует формату'
+        };
+    }
+    return {
+        valid: true
+    };
+    }
+
+
+    // Валидация пароля
+    function validatePassword2(password2) {
+    if (password2.length === 0) {
+        return {
+        error: 'Это поле обязательно для заполнения'
+        };
+    }
+    if (password2.length < 6) {
+        return {
+        error: 'Пожалуйста, введите 6 или более символов.'
+        };
+    }
+    return {
+        valid: true
+    };
+    }
+
+    // Валидация пароля повторного
+    function validatePassword22(password22) {
+    if (password22.length === 0) {
+        return {
+        error: 'Это поле обязательно для заполнения'
+        };
+    }
+    if (password22.length < 6) {
+        return {
+        error: 'Пожалуйста, введите 6 или более символов.'
+        };
+    }
+    return {
+        valid: true
+    };
+    }
+
+    function validateInput2($input, validate) {
+    var result2 = validate($input.val());
+    if (result2.error) {
+        $input.addClass('has-error')
+        .next('span')
+        .addClass('is-visible')
+        .text(result2.error);
+    } else {
+        $input.removeClass("has-error")
+        .next('span')
+        .removeClass('is-visible')
+        .text('');
+    }
+    return result2.valid;
+    }
+
+    var $signinEmail2 = $('#signin-email2').on('change keyup', function() {
+    validateInput2($signinEmail2, validateEmail2);
+    });
+
+    var $signinPassword2 = $('#signin-password2').on('change keyup', function() {
+    validateInput2($signinPassword2, validatePassword2);
+    });
+
+    var $signinPassword22 = $('#signin-password22').on('change keyup', function() {
+    validateInput2($signinPassword22, validatePassword2);
+    });
+
+    $('#id02 form').on('submit', function(e2) {
+    var valid2 = validateInput2($signinEmail2, validateEmail2) &
+        validateInput2($signinPassword2, validatePassword2) &
+        validateInput2($signinPassword22, validatePassword22);
+    if (!valid2) {
+        e2.preventDefault(); 
+    }
+    });
+    
+    $(".modal").scroll(function() { return false; });
+</script>
+
+<!-- Скрипт для welcome -->
+<script>
+    const infoBlocks = document.querySelectorAll('.info-block');
+    const welcomeButton = document.querySelector('.welcome_button');
+
+    welcomeButton.addEventListener('click', () => {
+    let currentBlock = document.querySelector('.info-block.active');
+    let nextBlock = currentBlock.nextElementSibling;
+    
+    if (!nextBlock) {
+        nextBlock = infoBlocks[0];
+    }
+    
+    currentBlock.classList.remove('active');
+    nextBlock.classList.add('active');
+
+    // Если достигнут последний блок
+    if (nextBlock.dataset.id === '5') {
+        // Плавно перейти на #about
+        window.scrollTo({
+        top: document.querySelector('#about').offsetTop,
+        behavior: 'smooth'
+        });
+        // Ждать 2 секунды и перейти на первый блок
+        setTimeout(() => {
+        currentBlock.classList.remove('active');
+        infoBlocks[0].classList.add('active');
+        }, 2000);
+    }
+    });
+</script>
+
+<!-- Скрипт для карты -->
+<script>
+  const form = document.querySelector('.add-place-form');
+  const submitButton = form.querySelector('.submit-btn');
+  const placeNameInput = form.querySelector('#place-name');
+  const placeAddressInput = form.querySelector('#place-address');
+  const placeDescriptionInput = form.querySelector('#place-description');
+
+  submitButton.addEventListener('click', () => {
+    if (!placeNameInput.value.trim() || !placeAddressInput.value.trim() || !placeDescriptionInput.value.trim()) {
+      alert('Пожалуйста, заполните все поля.');
+      return;
+    }
+
+    alert('Место отправлено на рассмотрение!');
+    form.reset();
+  });
+</script>
+
+
+<!-- Скрипт для участия -->
+<script>
+const joinForm = document.querySelector('.join-form');
+const joinName = document.getElementById('join-name');
+const joinEmail = document.getElementById('join-email');
+const joinPhone = document.getElementById('join-phone');
+const joinMessage = document.getElementById('join-message');
+
+joinForm.addEventListener('submit', (event) => {
+  event.preventDefault(); // отменяем стандартное поведение формы при отправке
+
+  if (joinName.value.trim() === '' || joinEmail.value.trim() === '' || joinPhone.value.trim() === '' || joinMessage.value.trim() === '') {
+    alert('Пожалуйста, заполните все поля формы.');
+    return;
+  }
+
+  // Отправка формы
+  alert('Ваша форма успешно отправлена!');
+  joinName.value = '';
+  joinEmail.value = '';
+  joinPhone.value = '';
+  joinMessage.value = '';
+});
+</script>
+
+<!-- Скрипт для календаря -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.29.1/moment.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/fullcalendar/3.10.2/fullcalendar.min.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fullcalendar/3.10.2/fullcalendar.min.css" />
+<script>
+  // Календарь мероприятий и событий
+  $(document).ready(function() {
+    $('.events-calendar .calendar').fullCalendar({
+      // Настройки календаря
+      header: {
+        left: 'prev,next today',
+        center: 'title',
+        right: 'month,agendaWeek,agendaDay'
+      },
+      defaultDate: moment(),
+      editable: false,
+      eventLimit: true,
+      events: [
+      {
+        title: 'Экологическая конференция',
+        start: '2023-04-15',
+        end: '2023-04-17'
+      },
+      {
+        title: 'День Земли',
+        start: '2023-04-22'
+      },
+      {
+        title: 'Всемирный день воды',
+        start: '2023-03-22'
+        },
+        {
+        title: 'День планеты Земля',
+        start: '2023-04-22'
+        },
+        {
+        title: 'День молодежи за чистую планету',
+        start: '2023-08-12'
+        }
+    ]
+    });
+  });
+
+  // Календарь устойчивых покупок
+  $(document).ready(function() {
+    $('.shopping-calendar .calendar').fullCalendar({
+      // Настройки календаря
+      header: {
+        left: 'prev,next today',
+        center: 'title',
+        right: 'month,agendaWeek,agendaDay'
+      },
+      defaultDate: moment(),
+      editable: false,
+      eventLimit: true,
+      events:  [
+                {
+                title: 'Скидки на солнечные панели',
+                start: '2023-04-01',
+                end: '2023-04-07'
+                },
+                {
+                title: 'Скидки на электромобили',
+                start: '2023-09-01',
+                end: '2023-09-07'
+                },
+                {
+                title: 'Скидки на экологические товары',
+                start: '2023-11-01',
+                end: '2023-11-07'
+                },
+            ]
+    });
+  });
+</script>
+
+<!-- Скрипт для калькулятора -->
+<script>
+    const form3 = document.querySelector('.calculator-form');
+    const resultText = document.querySelector('.result-text');
+    const emissionsText = document.querySelector('.emissions-text');
+    const impactText = document.querySelector('.impact-text');
+    form3.addEventListener('submit', function(event) {
+    event.preventDefault();
+    const water = Number(document.querySelector('#water-consumption').value);
+    const electricity = Number(document.querySelector('#electricity-consumption').value);
+    const gas = Number(document.querySelector('#gas-consumption').value);
+
+    const waterUsage = water / 1000;
+    const electricityUsage = electricity * 0.15;
+    const gasUsage = gas * 1.5;
+
+    const totalUsage = waterUsage + electricityUsage + gasUsage;
+    const emissions = totalUsage * 3.67;
+
+    resultText.textContent = `Вы используете ${totalUsage.toFixed(2)} кубических метров ресурсов.`;
+    emissionsText.textContent = `Ваша деятельность приводит к выбросу ${emissions.toFixed(2)} кг углекислого газа в год.`;
+    impactText.textContent = `Это очень плохо для нашей планеты. Если вы хотите сократить свой углеродный след, ознакомьтесь с нашими рекомендациями по устойчивому потреблению.`;
+    impactText.innerHTML += ` <a href="https://example.com">Узнать больше</a>.`;
+    });
+</script>
+
+<!-- Скрипт для видео -->
+<script>
+    var modalBtn = document.querySelector('.video-modal-btn');
+    var modalOverlay = document.querySelector('.video-modal-overlay');
+    var modalClose = document.querySelector('.video-modal-close');
+
+    modalBtn.addEventListener('click', function() {
+    modalOverlay.style.display = 'block';
+    });
+
+    window.addEventListener('click', function(event) {
+    if (event.target == modalOverlay || event.target == modalClose) {
+        modalOverlay.style.display = 'none';
+    }
+    });
+
+</script>
+
+<!-- Скрипт для footer -->
+<script>
+    const form4 = document.querySelector('.feedback-form form');
+    const nameInput = document.getElementById('footer-name');
+    const emailInput = document.getElementById('footer-email');
+    const messageInput = document.getElementById('message');
+
+    form4.addEventListener('submit', (event) => {
+    event.preventDefault();
+
+    if (!nameInput.value || !emailInput.value || !messageInput.value) {
+        alert('Пожалуйста, заполните все поля формы!');
+    } else {
+        alert('Сообщение успешно отправлено! Мы скоро с вами свяжемся.');
+        nameInput.value = '';
+        emailInput.value = '';
+        messageInput.value = '';
+    }
+    });
+</script>
+
+</html>
